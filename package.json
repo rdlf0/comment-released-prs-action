@@ -30,7 +30,7 @@
     "devDependencies": {
         "@types/node": "^24.19.4",
         "@vercel/ncc": "^0.45.0",
-        "tsx": "^4.23.15",
+        "tsx": "^4.23.16",
         "typescript": "^7.0.2"
     },
     "allowScripts": {
